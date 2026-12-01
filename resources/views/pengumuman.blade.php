@@ -60,7 +60,7 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="/pengumuman">
-                            Berita
+                            Pengumuman
                         </a>
                     </li>
                     <li class="nav-item">
