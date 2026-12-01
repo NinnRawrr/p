@@ -25,10 +25,10 @@
             <div class="collapse navbar-collapse float-center" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="/">Beranda</a>
+                        <a class="nav-link" href="/">Beranda</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="/profilsekolah">Profil</a>
+                        <a class="nav-link" href="/profilsekolah">Profil</a>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
@@ -58,19 +58,10 @@
                             <li><a class="dropdown-item" href="#">Something else here</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="/pengumuman" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/pengumuman">
                             Berita
                         </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">Galeri</a>
@@ -80,9 +71,9 @@
                     </li>
 
                 </ul>
-                <button type="button" class="btn btn-info"> 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16"
-                        height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16" float-end>
+                <button type="button" class="btn btn-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-search" viewBox="0 0 16 16" float-end>
                         <path
                             d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
                     </svg>
@@ -98,7 +89,8 @@
                 <table class="table">
                     <tbody>
                         <tr>
-                            <th scope="row"><img src="assets/dies.jpg" class="img-thumbnail" alt="Dies Natalis" width="600"></th>
+                            <th scope="row"><img src="assets/dies.jpg" class="img-thumbnail" alt="Dies Natalis"
+                                    width="600"></th>
                             <td>Kemeriahan Puncak Dies Natalis ke-39 dan Penutupan MPLS SMK PGRI Wlingi : Usung Tema
                                 "Nawasena Gita", Siap Cetak Lulusan Unggul Siap Kerja
                                 <p>WLINGI – Kemeriahan luar biasa menyelimuti kampus SMK PGRI Wlingi pada Kamis, 16 Juli
@@ -108,7 +100,8 @@
                             </td>
                         </tr>
                         <tr>
-                            <th scope="row"><img src="assets/mbg.jpg" class="img-thumbnail" alt="Program MBG" width="600"></th>
+                            <th scope="row"><img src="assets/mbg.jpg" class="img-thumbnail" alt="Program MBG"
+                                    width="600"></th>
                             <td>Progam MBG Di SMK PGRI WLINGI
                                 <p>Program Makan Bergizi Gratis (MBG) adalah program pemerintah yang bertujuan untuk
                                     meningkatkan gizi masyarakat, terutama kelompok rentan seperti anak sekolah, balita,
@@ -117,7 +110,8 @@
                             </td>
                         </tr>
                         <tr>
-                                <th scope="row"><img src="assets/dkv.jpg" class="img-thumbnail" alt="Pameran DKV" width="600"></th>
+                            <th scope="row"><img src="assets/dkv.jpg" class="img-thumbnail" alt="Pameran DKV"
+                                    width="600"></th>
                             <td>Pameran DKV SMK PGRI WLINGI 2026
                                 <P>Tidak semua jeritan bisa terdengar. Di balik senyuman dan ketenangan, tersimpan
                                     banyak rasa yang tak pernah terucap.Melalui karya visual penuh makna, imajinasi, dan
@@ -127,7 +121,8 @@
                             </td>
                         </tr>
                         <tr>
-                            <th scope="row"><img src="assets/lomba.jpg" class="img-thumbnail" alt="Lomba Tingkat Kabupaten" width="600"></th>
+                            <th scope="row"><img src="assets/lomba.jpg" class="img-thumbnail"
+                                    alt="Lomba Tingkat Kabupaten" width="600"></th>
                             <td>SMK PGRI WLINGI Menjadi Tuan Rumah Lomba Tingkat Kabupaten
                                 <p>Pada hari Sabtu, tanggal 14 Pebruari 2026 bertempat di SMKS PGRI Wlingi kampus 1
                                     telah menjadi tempat pilihan dalam ajang Lomba Kompetensi Siswa (LKS) Tingkat
@@ -136,7 +131,8 @@
                             </td>
                         </tr>
                         <tr>
-                            <th scope="row"><img src="assets/rekrut.jpg" class="img-thumbnail" alt="Rekrutmen" width="600"></th>
+                            <th scope="row"><img src="assets/rekrut.jpg" class="img-thumbnail" alt="Rekrutmen"
+                                    width="600"></th>
                             <td>Rekrutmen PT United Tractors Jakarta Bekerja Sama dengan SMK PGRI Wingi dan Dinas Tenaga
                                 Kerja Kabupaten Blitar
                                 <p>SMK PGRI Wlingi punya gawe tingkat Jawa Timur, yaitu Rekrutmen PT United Tractors. PT
@@ -148,8 +144,8 @@
                             </td>
                         </tr>
                         <tr>
-                            <th scope="row"><img src="assets/Piagam.png" class="img-thumbnail" alt="Piagam Penghargaan" width="300"
-                                    height="400"></th>
+                            <th scope="row"><img src="assets/Piagam.png" class="img-thumbnail" alt="Piagam Penghargaan"
+                                    width="300" height="400"></th>
                             <td>Piagam Penghargaan Gubernur Jawa Timur SMKS PGRI WLINGI KAB Blitar
                                 <p>Apresiasi yang setinggi-tingginya atas inisiasinya memberikan beasiswa Penuh dan
                                     Bantuan Keringanan biaya Pendidikan bagi Calon Murid Tahun Ajaran 2026/2027.</p>
@@ -161,14 +157,22 @@
             <div class="col-md-3 mt-3">
                 <ul class="list-group list-group-flush">
                     <li class="list-group-item">Jurusan</li>
-                    <li class="list-group-item"><a href="https://youtu.be/A2szliTf-f4?si=kbgUjnaTFsszkg6l">Teknik Pemesinan</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/o_FtnSdgLUg?si=h9-5Lu3rEYWerqY8">Teknik Kendaraan Ringan dan Otomotif</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/stMmUOji3nQ?si=fgyy4C5lugLg48Hy">Teknik Instalasi Listrik</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/I834z7rzL0o?si=L7Ix74ULFTMjkXj2">Teknik Komputer dan Jaringan</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/y6pEm65CRow?si=6GWpb1ebsL_USyFm">Rekayasa Perangkat Lunak</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/kJSy2ve-7as?si=t14O9xa0uxUrW5ed">Tata Kecantikan Kulit dan Rambut</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/-L90Jf_N3ww?si=OlaoNqYeiw8mux2E">Teknik Alat Berat</a></li>
-                    <li class="list-group-item"><a href="https://youtu.be/OQrpSersT2E?si=bS6jQnd6fMvShhdg">Desain Komunikasi Visual</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/A2szliTf-f4?si=kbgUjnaTFsszkg6l">Teknik
+                            Pemesinan</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/o_FtnSdgLUg?si=h9-5Lu3rEYWerqY8">Teknik
+                            Kendaraan Ringan dan Otomotif</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/stMmUOji3nQ?si=fgyy4C5lugLg48Hy">Teknik
+                            Instalasi Listrik</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/I834z7rzL0o?si=L7Ix74ULFTMjkXj2">Teknik
+                            Komputer dan Jaringan</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/y6pEm65CRow?si=6GWpb1ebsL_USyFm">Rekayasa
+                            Perangkat Lunak</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/kJSy2ve-7as?si=t14O9xa0uxUrW5ed">Tata
+                            Kecantikan Kulit dan Rambut</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/-L90Jf_N3ww?si=OlaoNqYeiw8mux2E">Teknik Alat
+                            Berat</a></li>
+                    <li class="list-group-item"><a href="https://youtu.be/OQrpSersT2E?si=bS6jQnd6fMvShhdg">Desain
+                            Komunikasi Visual</a></li>
                 </ul>
             </div>
         </div>
