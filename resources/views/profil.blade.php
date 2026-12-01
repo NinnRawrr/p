@@ -378,16 +378,21 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <footer class="bg-light mt-5">
-        <div class="p-3" style="background-color: #87a0e4;" data-bs-theme="light">
+    <footer class="bg-dark t-5 mt-4">
+        <div class="p-3 align-content-center" data-bs-theme="dark">
             <div class="row">
-                <div class="col">
-                    <p class="text-start">Web Sekolah &copy; 2026</p>
+                <div class="col-4">
+                    <p class="text-light">SMK PGRI Wlingi</p>
                 </div>
-                <div class="col">
-                    <p class="text-end">by Anindita & Halimatus</p>
+                <div class="col-4">
+                    <p class="text-light">Website ini dikembangkan oleh Anindita dan Halimatus</p>
+                </div>
+                <div class="col-4">
+                    <p class="text-light">&copy; SMK PGRI Wlingi. All right reserved. Powered by Anindita and Halimatus
+                    </p>
                 </div>
             </div>
+        </div>
         </div>
     </footer>
 </body>
